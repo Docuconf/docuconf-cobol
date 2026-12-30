@@ -47,7 +47,7 @@ jobs:
           git -C docuconf-go checkout "$rev"
       - uses: actions/setup-go@v5
         with:
-          go-version: "1.25"
+          go-version: "1.26"
       - name: go.mod and .github/docuconf-go.ref pin the same docuconf-go
         run: scripts/check-docuconf-go-pin.sh
       - name: Install GnuCOBOL, libcrypto (for PAYHOOK) and cue
