@@ -9,7 +9,7 @@ Documentation: [docuconf.dev](https://docuconf.dev) · [COBOL guide](https://doc
 
 ## 1. Install
 
-You need Go 1.25 or later and GnuCOBOL 3 (`apt-get install gnucobol3`). Until the first release is tagged, install both tools from source:
+You need Go 1.26 or later and GnuCOBOL 3 (`apt-get install gnucobol3`). Until the first release is tagged, install both tools from source:
 
 ```sh
 go install github.com/docuconf/docuconf-cobol/cmd/docuconf-cobol@latest

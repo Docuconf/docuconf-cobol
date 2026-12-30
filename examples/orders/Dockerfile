@@ -7,7 +7,7 @@
 # module still requires an older SDK, so it is built in a Go workspace
 # with the SDK from the same commit; when a release exists, copy its
 # binary instead and drop this stage.
-FROM golang:1.25 AS docuconf
+FROM golang:1.27 AS docuconf
 ARG DOCUCONF_VERSION=v0.2.1-0.20261229181535-037c1b2766a8
 RUN git clone -q https://github.com/docuconf/docuconf-go /docuconf-go \
  && cd /docuconf-go \
