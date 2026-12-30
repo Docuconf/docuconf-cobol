@@ -29,7 +29,7 @@ Everything a release publishes goes to GitHub, from the same `v*` tag:
   release and replaces the assets.
 - **Container image** (`image` job): `ghcr.io/docuconf/docuconf-cobol:<version>` and `:latest` (not for
   pre-releases), for linux/amd64, linux/arm64 and linux/s390x, built with buildx from the root `Dockerfile`: the
-  generator as a static binary at `/docuconf-cobol` on `gcr.io/distroless/static-debian12:nonroot`.
+  generator as a static binary at `/docuconf-cobol` on `gcr.io/distroless/static-debian13:nonroot`.
 
 Both jobs use only the workflow's own `GITHUB_TOKEN` (`contents: write` for the release, `packages: write` for the
 image): no accounts and no secrets. The only requirement is that the `Docuconf` organization lets `GITHUB_TOKEN` write
